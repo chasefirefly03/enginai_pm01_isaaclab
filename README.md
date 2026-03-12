@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # enginai_pm01_isaaclab
 Isaaclab for EnginAi PM01 robot base walking training.
 =======
@@ -69,7 +68,7 @@ It allows you to develop in an isolated environment, outside of the core Isaac L
 
         ```bash
         # use 'FULL_PATH_TO_isaaclab.sh|bat -p' instead of 'python' if Isaac Lab is not installed in Python venv or conda
-        python scripts/rsl_rl/play.py --task=Isaac-Velocity-Flat-PM01-v0 --num_envs=16 --checkpoint=<path_to_checkpoint>
+        python scripts/rsl_rl/play.py --task=Template-Velocity-Flat-PM01-v0 --num_envs=16 --checkpoint=<path_to_checkpoint>
         ```
 
     - Running a task with dummy agents:
