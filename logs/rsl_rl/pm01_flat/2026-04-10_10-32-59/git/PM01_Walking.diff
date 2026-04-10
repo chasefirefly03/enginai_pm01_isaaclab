@@ -1,0 +1,305 @@
+--- git status ---
+On branch main
+Changes not staged for commit:
+  (use "git add/rm <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	deleted:    logs/rsl_rl/pm01_flat/2026-03-12_10-52-10/model_0.pt
+	deleted:    logs/rsl_rl/pm01_flat/2026-03-12_10-52-10/model_1200.pt
+	deleted:    logs/rsl_rl/pm01_flat/2026-03-12_10-52-10/model_1600.pt
+	deleted:    logs/rsl_rl/pm01_flat/2026-03-12_10-52-10/model_2000.pt
+	deleted:    logs/rsl_rl/pm01_flat/2026-03-12_10-52-10/model_2400.pt
+	deleted:    logs/rsl_rl/pm01_flat/2026-03-12_10-52-10/model_2800.pt
+	deleted:    logs/rsl_rl/pm01_flat/2026-03-12_10-52-10/model_3200.pt
+	deleted:    logs/rsl_rl/pm01_flat/2026-03-12_10-52-10/model_3600.pt
+	deleted:    logs/rsl_rl/pm01_flat/2026-03-12_10-52-10/model_400.pt
+	deleted:    logs/rsl_rl/pm01_flat/2026-03-12_10-52-10/model_800.pt
+	modified:   source/PM01_Walking/PM01_Walking/tasks/manager_based/pm01_walking/pm01_robot_cfg.py
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	logs/rsl_rl/pm01_flat/2026-04-10_10-32-59/
+
+no changes added to commit (use "git add" and/or "git commit -a") 
+
+
+--- git diff ---
+diff --git a/logs/rsl_rl/pm01_flat/2026-03-12_10-52-10/model_0.pt b/logs/rsl_rl/pm01_flat/2026-03-12_10-52-10/model_0.pt
+deleted file mode 100644
+index d478be4..0000000
+--- a/logs/rsl_rl/pm01_flat/2026-03-12_10-52-10/model_0.pt
++++ /dev/null
+@@ -1,3 +0,0 @@
+-version https://git-lfs.github.com/spec/v1
+-oid sha256:c901fc6e95846b64d8a9da19e651b48ce0ca12bb2281f702710c4a95c423d57d
+-size 1121879
+diff --git a/logs/rsl_rl/pm01_flat/2026-03-12_10-52-10/model_1200.pt b/logs/rsl_rl/pm01_flat/2026-03-12_10-52-10/model_1200.pt
+deleted file mode 100644
+index 59e1153..0000000
+--- a/logs/rsl_rl/pm01_flat/2026-03-12_10-52-10/model_1200.pt
++++ /dev/null
+@@ -1,3 +0,0 @@
+-version https://git-lfs.github.com/spec/v1
+-oid sha256:01119ada697daae98aa8c044b8a9af1568eb2ccc2779f4a10187d785202e3587
+-size 1122549
+diff --git a/logs/rsl_rl/pm01_flat/2026-03-12_10-52-10/model_1600.pt b/logs/rsl_rl/pm01_flat/2026-03-12_10-52-10/model_1600.pt
+deleted file mode 100644
+index 0d36dd3..0000000
+--- a/logs/rsl_rl/pm01_flat/2026-03-12_10-52-10/model_1600.pt
++++ /dev/null
+@@ -1,3 +0,0 @@
+-version https://git-lfs.github.com/spec/v1
+-oid sha256:73d46b852cd87d98686145593a7923362d5b8491595e7c16da410e5e54dfc8f7
+-size 1122549
+diff --git a/logs/rsl_rl/pm01_flat/2026-03-12_10-52-10/model_2000.pt b/logs/rsl_rl/pm01_flat/2026-03-12_10-52-10/model_2000.pt
+deleted file mode 100644
+index 4446a7c..0000000
+--- a/logs/rsl_rl/pm01_flat/2026-03-12_10-52-10/model_2000.pt
++++ /dev/null
+@@ -1,3 +0,0 @@
+-version https://git-lfs.github.com/spec/v1
+-oid sha256:5cec9cb7a9e493983a7dd1ba0952ab64026d89c51ae3421e93c34382aa95e18f
+-size 1122549
+diff --git a/logs/rsl_rl/pm01_flat/2026-03-12_10-52-10/model_2400.pt b/logs/rsl_rl/pm01_flat/2026-03-12_10-52-10/model_2400.pt
+deleted file mode 100644
+index 61524da..0000000
+--- a/logs/rsl_rl/pm01_flat/2026-03-12_10-52-10/model_2400.pt
++++ /dev/null
+@@ -1,3 +0,0 @@
+-version https://git-lfs.github.com/spec/v1
+-oid sha256:093baa0c0fc5440a40c9af56ced9dfe794cec67bf014097c327b39d1dd1d0bb1
+-size 1122549
+diff --git a/logs/rsl_rl/pm01_flat/2026-03-12_10-52-10/model_2800.pt b/logs/rsl_rl/pm01_flat/2026-03-12_10-52-10/model_2800.pt
+deleted file mode 100644
+index 481b8f3..0000000
+--- a/logs/rsl_rl/pm01_flat/2026-03-12_10-52-10/model_2800.pt
++++ /dev/null
+@@ -1,3 +0,0 @@
+-version https://git-lfs.github.com/spec/v1
+-oid sha256:1e0d923121ca290902872c539ad05a7372fcb48634fb9f92650c821fb232ade0
+-size 1122549
+diff --git a/logs/rsl_rl/pm01_flat/2026-03-12_10-52-10/model_3200.pt b/logs/rsl_rl/pm01_flat/2026-03-12_10-52-10/model_3200.pt
+deleted file mode 100644
+index 823d0fb..0000000
+--- a/logs/rsl_rl/pm01_flat/2026-03-12_10-52-10/model_3200.pt
++++ /dev/null
+@@ -1,3 +0,0 @@
+-version https://git-lfs.github.com/spec/v1
+-oid sha256:707a65bef5b4bd183d9fed95fb0baa881a4bb31aa4fe90dca2689d1e8f4f15dd
+-size 1122549
+diff --git a/logs/rsl_rl/pm01_flat/2026-03-12_10-52-10/model_3600.pt b/logs/rsl_rl/pm01_flat/2026-03-12_10-52-10/model_3600.pt
+deleted file mode 100644
+index c4eabe4..0000000
+--- a/logs/rsl_rl/pm01_flat/2026-03-12_10-52-10/model_3600.pt
++++ /dev/null
+@@ -1,3 +0,0 @@
+-version https://git-lfs.github.com/spec/v1
+-oid sha256:beb0df1d54cf4adcda608c01f75293253eb31d93114f7487ab560aed2bc0ab09
+-size 1122549
+diff --git a/logs/rsl_rl/pm01_flat/2026-03-12_10-52-10/model_400.pt b/logs/rsl_rl/pm01_flat/2026-03-12_10-52-10/model_400.pt
+deleted file mode 100644
+index 6e1db42..0000000
+--- a/logs/rsl_rl/pm01_flat/2026-03-12_10-52-10/model_400.pt
++++ /dev/null
+@@ -1,3 +0,0 @@
+-version https://git-lfs.github.com/spec/v1
+-oid sha256:04be89c01471d0c2f29a163d3e3093f32b3f9cd17dcc99d4478d29bd9be22326
+-size 1122475
+diff --git a/logs/rsl_rl/pm01_flat/2026-03-12_10-52-10/model_800.pt b/logs/rsl_rl/pm01_flat/2026-03-12_10-52-10/model_800.pt
+deleted file mode 100644
+index c52bad0..0000000
+--- a/logs/rsl_rl/pm01_flat/2026-03-12_10-52-10/model_800.pt
++++ /dev/null
+@@ -1,3 +0,0 @@
+-version https://git-lfs.github.com/spec/v1
+-oid sha256:af036af1d90dfb4655c7a75207b50edb1c690c4480d0006f3914efdfe81cc5ec
+-size 1122475
+diff --git a/source/PM01_Walking/PM01_Walking/tasks/manager_based/pm01_walking/pm01_robot_cfg.py b/source/PM01_Walking/PM01_Walking/tasks/manager_based/pm01_walking/pm01_robot_cfg.py
+index a10c45d..10dcbff 100644
+--- a/source/PM01_Walking/PM01_Walking/tasks/manager_based/pm01_walking/pm01_robot_cfg.py
++++ b/source/PM01_Walking/PM01_Walking/tasks/manager_based/pm01_walking/pm01_robot_cfg.py
+@@ -5,7 +5,7 @@ from isaaclab.assets.articulation import ArticulationCfg
+ 
+ PM01_CFG = ArticulationCfg(
+     spawn=sim_utils.UsdFileCfg(
+-        usd_path="/home/alny/pm01/urdf/pm01/urdf/pm01/pm01.usd",
++        usd_path="PM01_Walking/source/PM01_Walking/usd_model/pm01/pm01.usd",
+         activate_contact_sensors=True,
+         rigid_props=sim_utils.RigidBodyPropertiesCfg(
+             disable_gravity=False,
+@@ -18,10 +18,11 @@ PM01_CFG = ArticulationCfg(
+         ),
+         articulation_props=sim_utils.ArticulationRootPropertiesCfg(
+             enabled_self_collisions=False, solver_position_iteration_count=4, solver_velocity_iteration_count=4
++            # enabled_self_collisions=True, solver_position_iteration_count=4, solver_velocity_iteration_count=4
+         ),
+     ),
+     init_state=ArticulationCfg.InitialStateCfg(
+-        pos=(0.0, 0.0, 1.05),
++        pos=(0.0, 0.0, 0.8),    #0.8
+         joint_pos={
+             "j00_hip_pitch_l": -0.24,
+             "j01_hip_roll_l": 0.0,
+@@ -35,48 +36,132 @@ PM01_CFG = ArticulationCfg(
+             "j09_knee_pitch_r": 0.48,
+             "j10_ankle_pitch_r": -0.24,
+             "j11_ankle_roll_r": 0.0,
++
++            # 腰部 (1个关节)
++            "j12_waist_yaw": 0.0,
++
++            # 左臂 (5个关节)
++            "j13_shoulder_pitch_l": 0.2, #0
++            "j14_shoulder_roll_l": 0.13, #0.1
++            "j15_shoulder_yaw_l": 0.0,
++            "j16_elbow_pitch_l": -0.65, #0.0
++            "j17_elbow_yaw_l": 0.0,
++
++            # 右臂 (5个关节)
++            "j18_shoulder_pitch_r": 0.2, #0
++            "j19_shoulder_roll_r": -0.13, #0.1
++            "j20_shoulder_yaw_r": 0.0,
++            "j21_elbow_pitch_r": -0.65, #0.0
++            "j22_elbow_yaw_r": 0.0,
++
++            # 头部 (1个关节)
++            "j23_head_yaw": 0.0,
+         },
+         joint_vel={".*": 0.0},
+     ),
+     soft_joint_pos_limit_factor=1.0,
+     actuators={
+-        "robot":ImplicitActuatorCfg(
++        "legs":ImplicitActuatorCfg(
+             joint_names_expr = [
++                # 左腿 (6个关节)
+                 "j00_hip_pitch_l", "j01_hip_roll_l", "j02_hip_yaw_l", 
+                 "j03_knee_pitch_l", "j04_ankle_pitch_l", "j05_ankle_roll_l",
++                
++                # 右腿 (6个关节)
+                 "j06_hip_pitch_r", "j07_hip_roll_r", "j08_hip_yaw_r", 
+-                "j09_knee_pitch_r", "j10_ankle_pitch_r", "j11_ankle_roll_r"
++                "j09_knee_pitch_r", "j10_ankle_pitch_r", "j11_ankle_roll_r",
++
++                # 腰部 (1个关节)
++                "j12_waist_yaw",
++                
++                # 左臂 (5个关节)
++                "j13_shoulder_pitch_l", "j14_shoulder_roll_l", "j15_shoulder_yaw_l",
++                "j16_elbow_pitch_l", "j17_elbow_yaw_l",
++                
++                # 右臂 (5个关节)
++                "j18_shoulder_pitch_r", "j19_shoulder_roll_r", "j20_shoulder_yaw_r",
++                "j21_elbow_pitch_r", "j22_elbow_yaw_r",
++                
++                # 头部 (1个关节)
++                "j23_head_yaw"
+             ],
+-            effort_limit_sim=300,
+-            stiffness={
+-                "j00_hip_pitch_l": 70,
+-                "j01_hip_roll_l": 50,
+-                "j02_hip_yaw_l": 50,
+-                "j03_knee_pitch_l": 70,
+-                "j04_ankle_pitch_l": 20,
+-                "j05_ankle_roll_l": 20,
+-                "j06_hip_pitch_r": 70, 
+-                "j07_hip_roll_r": 50,
+-                "j08_hip_yaw_r": 50,
+-                "j09_knee_pitch_r": 70,
+-                "j10_ankle_pitch_r": 20,
+-                "j11_ankle_roll_r": 20, 
++            effort_limit={
++                ".*_hip_pitch_.*": 164,
++                ".*_hip_roll_.*": 164,
++                ".*_hip_yaw_.*": 52,
++                ".*_knee_pitch_.*": 164,
++                ".*_ankle_pitch_.*": 52,
++                ".*_ankle_roll_.*": 52,
++                "j12_waist_yaw": 52,
++                ".*_shoulder_.*": 52,
++                ".*_elbow_.*": 52,
++                "j23_head_yaw": 52,
+             },
+-            damping={
+-                "j00_hip_pitch_l": 7.0,   
+-                "j01_hip_roll_l": 5.0,    
+-                "j02_hip_yaw_l": 5.0,     
+-                "j03_knee_pitch_l": 7.0,  
+-                "j04_ankle_pitch_l": 0.2, 
+-                "j05_ankle_roll_l": 0.2,                
+-                "j06_hip_pitch_r": 7.0,   
+-                "j07_hip_roll_r": 5.0,    
+-                "j08_hip_yaw_r": 5.0,     
+-                "j09_knee_pitch_r": 7.0,  
+-                "j10_ankle_pitch_r": 0.2, 
+-                "j11_ankle_roll_r": 0.2,  
++
++            velocity_limit={
++                ".*_hip_pitch_.*": 26.3,
++                ".*_hip_roll_.*": 26.3,
++                ".*_hip_yaw_.*": 35.2,
++                ".*_knee_pitch_.*": 26.3,
++                ".*_ankle_pitch_.*": 35.2,
++                ".*_ankle_roll_.*": 35.2,
++                "j12_waist_yaw": 35.2,
++                ".*_shoulder_.*": 35.2,
++                ".*_elbow_.*": 35.2,
++                "j23_head_yaw": 35.2,
+             },
++            # stiffness={
++            #     ".*_hip_roll_.*":   150,    
++            #     ".*_hip_yaw_.*":    150,    
++
++            #     ".*_hip_pitch_.*":  200,   
++            #     ".*_knee_pitch_.*": 200,  
++            #     "j12_waist_yaw":    200,
++
++            #     ".*_ankle_.*":      150,
++                
++            #     ".*_shoulder_.*":   80,
++            #     ".*_elbow_.*":      80,
++            #     "j23_head_yaw":     80,      
++            # },
++            stiffness={
++                ".*_hip_roll_.*":   150,    
++                ".*_hip_yaw_.*":    150,    
++
++                ".*_hip_pitch_.*":  200,   
++                ".*_knee_pitch_.*": 200,  
++                "j12_waist_yaw":    200,
++
++                ".*_ankle_.*":      50,
++                
++                ".*_shoulder_.*":   40,
++                ".*_elbow_.*":      40,
++                "j23_head_yaw":     40,      
++            },            
++            damping={
++                ".*_hip_pitch_.*":  7.0,   
++                ".*_hip_roll_.*":   3.0,   
++                ".*_hip_yaw_.*":    3.0,     
++                ".*_knee_pitch_.*": 7.0,  
++                ".*_ankle_.*":      7.0,
++                "j12_waist_yaw":    3.0,
++
++                ".*_shoulder_.*":   3.0,
++                ".*_elbow_.*":      3.0,
++                "j23_head_yaw":     3.0,  
++            },  
++            armature = {
++            ".*_hip_pitch_.*": 0.0453,
++            ".*_hip_roll_.*": 0.0453,
++            ".*_hip_yaw_.*": 0.0067,
++            ".*_knee_.*": 0.0453,
++            ".*_ankle_.*": 0.0067,
++            ".*_waist_.*": 0.0067,
++            ".*_shoulder_.*": 0.0067,
++            ".*_elbow_.*": 0.0067,
++            ".*_head_.*": 0.0067,
++        }
+         ),
+ 
+     },
+-)
+\ No newline at end of file
++)
